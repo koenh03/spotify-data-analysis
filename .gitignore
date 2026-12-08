@@ -222,5 +222,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-/data_json
-/data_csv
+/spotify_data_json
+/spotify_data_csv
+
+/genre_dataset
+test.ipynb

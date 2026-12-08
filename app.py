@@ -4,7 +4,7 @@ import pandas as pd
 
 app = Flask(__name__)
 
-DATA_FILE = Path("data_csv") / "Streaming_History_Audio_All.csv"
+DATA_FILE = Path("spotify_data_csv") / "Streaming_History_Audio_All.csv"
 TIMEZONE = "UTC"  # Change to e.g. "Europe/Amsterdam" for local dates/hours
 WEEKDAY_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]

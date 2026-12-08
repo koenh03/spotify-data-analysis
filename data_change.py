@@ -45,8 +45,8 @@ def get_record_year(record, source_path, record_number):
 
 def convert_extended_history():
     project_dir = Path(__file__).resolve().parent
-    input_dir = project_dir / "data_json" / "Spotify Extended Streaming History"
-    output_dir = project_dir / "data_csv"
+    input_dir = project_dir / "spotify_data_json" / "Spotify Extended Streaming History"
+    output_dir = project_dir / "spotify_data_csv"
     source_files = sorted(
         path
         for path in input_dir.glob("Streaming_History_*.json")
